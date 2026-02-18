@@ -1,0 +1,86 @@
+🚀 CLAMASON EQUIPMENT LOGGER - CLOUDFLARE DEPLOYMENT GUIDE
+================================================================
+
+📦 DEPLOYMENT FILES (All ready in /mnt/user-data/outputs/):
+✅ index.html (105 KB)
+✅ logger-manifest.json
+✅ logger-sw.js
+✅ icon-192.png
+✅ icon-512.png
+
+🔧 DEPLOYMENT STEPS:
+
+STEP 1: CREATE GITHUB REPOSITORY
+---------------------------------
+1. Go to https://github.com/new
+2. Repository name: equipment-logger
+3. Public repository
+4. ✅ Click "Create repository"
+
+STEP 2: UPLOAD FILES TO GITHUB
+-------------------------------
+1. Click "uploading an existing file"
+2. Drag and drop ALL 5 files:
+   • index.html
+   • logger-manifest.json
+   • logger-sw.js
+   • icon-192.png
+   • icon-512.png
+3. Commit message: "Initial deployment"
+4. ✅ Click "Commit changes"
+
+STEP 3: DEPLOY TO CLOUDFLARE PAGES
+-----------------------------------
+1. Go to https://dash.cloudflare.com
+2. Click "Workers & Pages"
+3. Click "Create application"
+4. Click "Pages" tab
+5. Click "Connect to Git"
+6. Select "equipment-logger" repository
+7. Build settings:
+   • Framework preset: None
+   • Build command: (leave empty)
+   • Build output directory: (leave empty)
+   • Production branch: main
+8. ✅ Click "Save and Deploy"
+
+⏱️ Wait 2-3 minutes for deployment...
+
+STEP 4: GET YOUR URL
+--------------------
+Your app will be live at:
+https://equipment-logger.pages.dev
+
+🎯 DONE! 
+
+📱 TO USE ON YOUR PHONE:
+1. Open https://equipment-logger.pages.dev in Chrome
+2. Tap the menu (⋮)
+3. Tap "Add to Home screen"
+4. ✅ Icon appears on your phone - works like a real app!
+
+💾 YOUR DATA:
+• Saves automatically in browser storage
+• Works offline after first load
+• Data stays on YOUR device (privacy!)
+• Use data-recovery.html to backup/restore if needed
+
+🔒 SECURITY:
+• No server - everything runs in browser
+• No login needed
+• Your data never leaves your device
+• HTTPS encrypted via Cloudflare
+
+📊 FEATURES:
+✅ Equipment tracking
+✅ Stoppage logging (breakdown, stoppage, micro-stoppage)
+✅ MTTR & MTBF monitoring
+✅ OEE tracking (Overall + Per Equipment)
+✅ Critical spares inventory
+✅ Preventive maintenance scheduling
+✅ Export all data to CSV
+
+===============================================================
+Need help? Follow the same process we used for the electrical
+risk assessment app!
+===============================================================
